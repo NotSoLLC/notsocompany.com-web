@@ -7,7 +7,7 @@ import { LINK_CLASS_NAME, Page } from './Layout';
 
 // privacy.html's title and description say the same, keep them in sync
 export const PRIVACY_TITLE = 'Privacy Policy';
-export const PRIVACY_UPDATED = 'December 8, 2026';
+export const PRIVACY_UPDATED = 'December 24, 2026';
 
 // the address NotSoBot's terms and privacy policy give for the company
 const COMPANY_ADDRESS = '254 Chapman Rd, Ste 208 #8692 Newark, Delaware 19702';
@@ -34,7 +34,8 @@ export function Privacy() {
         </p>
 
         <Section title='Who we are'>
-          <p>{LEGAL_NAME} (doing business as {COMPANY_NAME}), a Delaware limited liability company, {COMPANY_ADDRESS}. We run NotSoBot (notsobot.com and nsb.gg), NotSoStudio (notsostudio.com), NotSoGames (notsogames.com), NotSoFish (notsofish.com), NotSoSpace (notsospace.com) and NotSoSafety (notsosafety.com).</p>
+          <p>{LEGAL_NAME} (doing business as {COMPANY_NAME}), a Delaware limited liability company, {COMPANY_ADDRESS}. We run NotSoBot (notsobot.com and nsb.gg), NotSoStudio (notsostudio.com), NotSoGames (notsogames.com), NotSoFish (notsofish.com), NotSoSpace (notsospace.com), files.gg and NotSoSafety (notsosafety.com).</p>
+          <p>The files.gg administrator manages the waitlist directly on files.gg. Read the <a className={LINK} href='https://files.gg/privacy'>files.gg waitlist privacy notice</a> to learn how to leave the list.</p>
         </Section>
 
         <Section title='notsocompany.com'>

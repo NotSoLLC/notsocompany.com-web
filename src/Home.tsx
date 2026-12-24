@@ -1,6 +1,7 @@
-import { ArrowUpRight, Fish, Gamepad2, LayoutGrid, Plus, ShieldCheck, WandSparkles, type LucideIcon } from 'lucide-react';
+import { ArrowUpRight, Fish, Gamepad2, LayoutGrid, ListPlus, Plus, ShieldCheck, WandSparkles, type LucideIcon } from 'lucide-react';
 
 import companyLogo from './assets/logos/NotSoCompanyLogo.svg';
+import filesLogo from './assets/logos/filesgg-mark.svg';
 import notSoFishLogo from './assets/logos/NotSoFishLogo.svg';
 import notSoBotLogo from './assets/logos/NotSoLogo.svg';
 import notSoGamesLogo from './assets/logos/NotSoGamesLogo.svg';
@@ -88,6 +89,14 @@ const PRODUCT_GROUPS: Array<ProductGroup> = [
         pitch: 'Profiles, stats and account hub across our apps.',
         logo: notSoSpaceLogo,
         action: {label: 'Open Space', href: 'https://notsospace.com', icon: LayoutGrid},
+      },
+      {
+        name: 'files.gg',
+        href: 'https://files.gg/',
+        pitch: 'File sharing with previews in your browser.',
+        logo: filesLogo,
+        action: {label: 'Join waitlist', href: 'https://files.gg/', icon: ListPlus},
+        links: [{label: 'Waitlist privacy', href: 'https://files.gg/privacy'}],
       },
     ],
   },

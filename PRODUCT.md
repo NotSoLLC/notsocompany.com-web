@@ -38,7 +38,7 @@ and reaching that product or the policy in one step.
   itself, and exactly what the analytics record. Changes to the site must keep those statements true, or the policy
   and its date change with them.
 - Products listed today, grouped into **Apps** and **Models**:
-  - **Apps:** NotSoBot (with nsb.gg, its short links and file host), NotSoStudio, NotSoGames, NotSoFish, NotSoSpace.
+  - **Apps:** NotSoBot (with nsb.gg, its short links and file host), NotSoStudio, NotSoGames, NotSoFish, NotSoSpace, files.gg (email waitlist).
   - **Models:** NotSoSafety.
 
 ## Brand Commitments
